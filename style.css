@@ -1,0 +1,117 @@
+/* -----------------------
+   Task 1: Basic Page Styling
+------------------------ */
+
+body{
+    margin:20px;
+    padding:20px;
+    background-color:#FFF8F5;
+    font-family:Arial, sans-serif;
+    color:#333;
+}
+
+/* -----------------------
+   Task 2: Header & Footer
+------------------------ */
+
+header{
+    background-color:#C2185B;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:30px;
+}
+
+footer{
+    background-color:#C2185B;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* -----------------------
+   Task 3: Navigation Bar
+------------------------ */
+
+nav{
+    background-color:#F8BBD0;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    text-decoration:none;
+    display:inline-block;
+    margin:0 15px;
+    color:#880E4F;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:white;
+}
+
+/* -----------------------
+   Task 4: Card Styling
+------------------------ */
+
+.card{
+    width:300px;
+    margin:30px auto;
+    padding:20px;
+    background-color:white;
+    border:2px solid #F48FB1;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* -----------------------
+   Task 5: List Styling
+------------------------ */
+
+ol{
+    list-style-type:upper-roman;
+}
+
+ol li{
+    margin:10px 0;
+    color:#AD1457;
+}
+
+dl{
+    background-color:#FCE4EC;
+    padding:15px;
+    border-radius:8px;
+}
+
+/* -----------------------
+   Task 6: Consistent Layout
+------------------------ */
+
+main{
+    margin:20px auto;
+    max-width:1000px;
+}
+
+html, body{
+    height:100%;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+}
+
+main{
+    flex:1;
+}
+
+h2,h3{
+    color:#C2185B;
+}
+
+p{
+    line-height:1.6;
+}
